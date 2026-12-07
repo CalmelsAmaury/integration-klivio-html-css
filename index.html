@@ -1,98 +1,168 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <img src="maquette/logo.png">
-            <h1>Les formations</h1>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <img src="maquette/logo.png">
+        <nav>
+            <p>Les formations</p>
+            <input type="search" id="recherche" placeholder="Recherchez">
+        </nav>
+        <button id="bouton-connexion">Connexion</button>
+        <button id="bouton-inscription">Inscription</button>
+    </header>
+    <main>
+        <section style="background-image: url(maquette/bg-header.png);">
+            <h1>KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
+            <h2>LES MEILLEURS FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</h2>
+            <button>En savoir plus</button>
+        </section>
+        <section class="formations-populaires">
+            <h2>Les formations populaires</h2>
             <div>
-                <input type="search" placeholder="Recherch">
+                <img src="maquette/img-course.png">
+                <h3>Parler en public</h3>
+                <p>Sonia Lefèvre | Coach prise de parule</p>
+                <p>Gagnez en aisance et captez votre auditoire</p>
             </div>
-            <button>Connexion</button>
-            <button>Inscription</button>
-        </header>
-        <main>
-            <section>
-                <h2>KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h2>
-                <h3>LES MEILLEURS FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</h3>
-                <button>En savoir plus</button>
-            </section>
-            <section>
-                <h2>Les formations populaires</h2>
-                <div>
-                    <img>
-                    <h3>Parler en public</h3>
-                    <p>Sonia Lefèvre | Coach prise de parole</p>
-                    <p>Gagnez en aisance et captez votre auditoire</p>
-                </div>
-                <div>
-                    <img>
-                    <h3>Gérer le stress</h3>
-                    <p>Lucie Garnier | Formatrice</p>
-                    <p>Apprenez à rester serein face aux défis</p>
-                </div>
-                <div>
-                    <img>
-                    <h3>Travailler en équipe</h3>
-                    <p>David Moreau | Expert</p>
-                    <p>Collaborez efficacement, même à distance</p>
-                </div>
-                <div>
-                    <h3>Gérer son temps</h3>
-                    <p>Claire Dumas | Coach organisation</p>
-                    <p>Optimisez vos journées et gagnez en efficacité</p>
-                </div>
-                <button>Voir plus de formations</button>
-            </section>
-            <section>
-                <h2>Les formations récentes</h2>
-                <div>
-                    <img>
-                    <h3>Parler en public</h3>
-                    <p>Sonia Lefèvre | Coach prise de parole</p>
-                    <p>Gagnez en aisance et captez votre auditoire</p>
-                </div>
-                <div>
-                    <img>
-                    <h3>Gérer le stress</h3>
-                    <p>Lucie Garnier | Formatrice</p>
-                    <p>Apprenez à rester serein face aux défis</p>
-                </div>
-                <div>
-                    <img>
-                    <h3>Travailler en équipe</h3>
-                    <p>David Moreau | Expert</p>
-                    <p>Collaborez efficacement, même à distance</p>
-                </div>
-                <div>
-                    <h3>Gérer son temps</h3>
-                    <p>Claire Dumas | Coach organisation</p>
-                    <p>Optimisez vos journées et gagnez en efficacité</p>
-                </div>
-                <button>Voir plus de formations</button>
-            </section>
-            <section>
-                <h2>AVIS CLIENTS</h2>
-                <div>
-                    <img>
-                    <h3>Juliette</h3>
-                    <p>J’ai trouvé le parcours tr s bien structuré : vidéos courtes, quizzes pertinents et projets
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Gérer le stress</h3>
+                <p>Lucie Garnier | Formatrice</p>
+                <p>Apprenez à rester serein face aux défis</p>
+            </div>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Travailler en équipe</h3>
+                <p>David Moreau | Expert</p>
+                <p>Cullaborez efficacement, même à distance</p>
+            </div>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Gérer son temps</h3>
+                <p>Claire Dumas | Coach organisation</p>
+                <p>Optimisez vos journées et gagnez en efficacité</p>
+            </div>
+            <button>Voir plus de formations</button>
+        </section>
+        <section class="formations récentes">
+            <h2>Les formations récentes</h2>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Mieux communiquer</h3>
+                <p>Julien Martel | Coach en comm.</p>
+                <p>Améliorez vos échanges et votre impact relationnel</p>
+            </div>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Maîtriser ses émotions</h3>
+                <p>Amel Benali | Psy. du travail</p>
+                <p>Développez calme et intelligence émotionnelle</p>
+            </div>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>Résoudre les problèmes</h3>
+                <p>Thomas Rivière | Expert</p>
+                <p>Analysez, décidez et trouvez des solutions durables</p>
+            </div>
+            <div>
+                <img src="maquette/img-course.png">
+                <h3>LeaderShip positif</h3>
+                <p>Marc Nguyen | Consultant</p>
+                <p>Inspirez, motivez et fédérez votre équipe</p>
+            </div>
+            <button>Voir plus de formations</button>
+        </section>
+        <section>
+            <h2>AVIS CLIENTS</h2>
+            <div>
+                <img src="maquette/juliette.png">
+                <h3>Juliette</h3>
+                <p>J’ai trouvé le parcours tr s bien structuré : vidéos courtes, quizzes pertinents et projets
                     pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire
                     et la progression est motivante parfait pour se former en autonomie.</p>
-                </div>
-                <div>
-                    <img>
-                    <h3>Camille</h3>
-                    <p>on équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et
+            </div>
+            <div>
+                <img src="maquette/camille.png">
+                <h3>Camille</h3>
+                <p>on équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et
                     les corrections automatiques ont vraiment aidé. déal pour démarrer et progresser
                     rapidement.</p>
-                </div>
-            </section>
-        </main>
-    </body>
+            </div>
+        </section>
+        <section>
+            <h2>LES AVANTAGES KLIVIO</h2>
+            <ul>
+                <li>Suivi de sa progression</li>
+                <li>Exercices et QCM pour la mise en pratique</li>
+                <li>Possibilités de télécharger/imprimer les formations</li>
+                <li>Contenu qualitatif et vérifié</li>
+                <li>Suivi en autonomie, 24h/24, 7j/7</li>
+                <li>Espaces d'échanges dédiés pour poser ses questions sur les formations</li>
+            </ul>
+                <img src="maquette/avantages.png">
+        </section>
+        <section>
+            <h2>CRÉES VOS FORMATIONS AVEC KLIVIO</h2>
+            <ul>
+                <li>Commission unique, au pourcentage sur les ventes</li>
+                <li>Mise en avant sur la platforme</li>
+                <li>Contrôle total sur le cours: contenu, prix</li>
+                <li>Fonctionnalités avancées : espace commentaires,
+                possibilité de créer des QCM, exercices, vidéos,
+                téléchargement en PDF, suivi des statistiques des
+                ventes, gestion de codes promos, gestion de la
+                facturation, etc</li>
+                <li>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d'auteur</li>
+            </ul>
+        </section>
+        <section>
+            <h2>À PROPOS DE KLIVIO</h2>
+            <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
+            approche éducative. Nous nous engageons à assurer une rémunération
+            équitable pour les créateurs de contenu, reconnaissant la qualité de leur
+            travail.
+
+            Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité
+            écessaire pour explorer divers sujets. La transparence est au cœur de notre
+            démarche, garantissant une clarté totale sur les formations que les
+            instructeurs proposent. Ensemble, ces valeurs forment le socle d'une
+            ducation enrichissante et équitable, guidant notre mission d'offrir des
+            pportunités d'apprentissage de qualité</p>
+        </section>
+        <section>
+            <h2>NOUS CONTACTER</h2>
+            <input type="text" placehulder="Nom">
+            <input type="text" placehulder="Email">
+            <input type="text" placehulder="Votre message">
+            <button>Envoyer</button>
+        </section>
+    </main>
+    <footer>
+        <img src="maquette/logo.png">
+        <h3>Mentions légales</h3>
+        <ul>
+            <li>CGU</li>
+            <li>CGV</li>
+            <li>FAQ</li>
+            <li>Contact</li>
+        </ul>
+        <h3>Coordonnées</h3>
+        <ul>
+            <li>1 place de république, 75003 Paris</li>
+            <li>01.02.03.04.05</li>
+            <li>contact@klivio.fr</li>
+        </ul>
+        <button>Connexion</button>
+        <button>Inscription</button>
+        <p>© Klivio - 2025</p>
+        <p>Suivez - nous</p>
+    </footer>
+</body>
+
 </html>

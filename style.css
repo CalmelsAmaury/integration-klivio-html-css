@@ -1,0 +1,35 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+header {
+    background-color: #152237;
+    color: white;
+    flex-direction: row;
+}
+
+#recherche {
+    background-color: #152237;
+    color: white;
+}
+
+#bouton-connexion {
+    background-color: white;
+}
+
+#bouton-inscription {
+    background: linear-gradient(to right, #3cc07d, #16a8cd);
+}
+
+
+
+.formation-populaires {
+    background-color: white;
+}
+
+.formation-récentes {
+    background-color: #152237;
+}
