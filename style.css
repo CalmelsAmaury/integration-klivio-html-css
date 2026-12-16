@@ -40,11 +40,11 @@ p {
 }
 
 header .inner {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
     align-items: center;
     height: 100px;
+    width: 100%;
     background-color: #152237;
     color: white;
     position: relative;
@@ -56,10 +56,21 @@ header p {
     margin-left: 105px;
 }
 
-header img,
-#recherche,
-header button {
-    max-height: 50%;
+#header-logo {
+    height: 50px;
+}
+
+#header-gauche {
+    display: flex;
+    grid-column-start: 1;
+    gap: 0;
+    align-items: center;
+}
+
+#header-milieu {
+    display: flex;
+    grid-column-start: 2;
+    justify-content: center;
 }
 
 #recherche {
@@ -68,10 +79,7 @@ header button {
     border-radius: 5px;
     border-color: white;
     padding: 10px 20px;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 30%;
+    width: 80%;
 }
 
 #recherche::placeholder {
@@ -80,16 +88,22 @@ header button {
 
 #loupe {
     background: none;
-    position: absolute;
-    display: flex;
-    align-items: center;
-    left: 1100px;
-    text-indent: -999999999px;
+    position: relative;
+    margin-left: -40px;
+    padding: 5px;
+}
+
+#loupe-img {
+    position: 0;
+    height: 24px;
+    width: 24px;
 }
 
 #boutons1 {
+    justify-self: end;
     display: flex;
     gap: 20px;
+    grid-column-start: 3;
 }
 
 .bouton-connexion {
@@ -203,10 +217,14 @@ header button {
     right: 12px;
     bottom: 170px;
     gap: 8px;
-    background: white;
+    background-color: white;
     padding: 6px 12px;
     border-radius: 30px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.prix1 {
+    background-color: #152237;
 }
 
 .prix-actuel {
@@ -216,6 +234,18 @@ header button {
 }
 
 .ancien-prix {
+    font-size: 11px;
+    color: #87909c;
+    text-decoration: line-through;
+}
+
+.prix-actuel1 {
+    font-size: 21px;
+    font-weight: 800;
+    color: white;
+}
+
+.ancien-prix1 {
     font-size: 11px;
     color: #87909c;
     text-decoration: line-through;
@@ -370,6 +400,7 @@ header button {
     flex-direction: column;
     width: 50%;
     box-sizing: border-box;
+    margin-left: 60px;
 }
 
 .card-créez h2 {

@@ -15,10 +15,14 @@
 <body>
     <header>
         <div class="inner">
-            <img src="maquette/logo.png" alt="Logo de KLIVIO">
-            <p>Les formations</p>
-            <input type="search" id="recherche" placeholder="Rechercher">
-            <button class="bouton" id="loupe">loupe recherche<img src="maquette/Icons/loupe.png" alt="icone d'une loupe pour effectuer la rechercher"></button>
+            <div id="header-gauche">
+                <img src="maquette/logo.png" id="header-logo" alt="Logo de KLIVIO">
+                <p>Les formations</p>
+            </div>
+            <div id="header-milieu">
+                <input type="search" id="recherche" placeholder="Rechercher">
+                <button class="bouton" id="loupe"><img src="maquette/Icons/loupe.png" id="loupe-img" alt="icone d'une loupe pour effectuer la rechercher"></button>
+            </div>
             <div id="boutons1">
                 <button class="bouton-connexion bouton">Connexion</button>
                 <button class="bouton-inscription bouton">Inscription</button>
@@ -43,9 +47,9 @@
                 <article class="container-formation">
                     <div class="card-formation">
                         <img src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="prix">
-                            <span class="prix-actuel">15,99 €</span>
-                            <span class="ancien-prix">60 €</span>
+                        <div class="prix prix1">
+                            <span class="prix-actuel1">15,99 €</span>
+                            <span class="ancien-prix1">60 €</span>
                         </div>
                         <h3>Parler en public</h3>
                         <p>Sonia Lefèvre | Coach prise de parole</p>
@@ -60,9 +64,9 @@
                     </div>
                     <div class="card-formation">
                         <img src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="prix">
-                            <span class="prix-actuel">15,99 €</span>
-                            <span class="ancien-prix">60 €</span>
+                        <div class="prix prix1">
+                            <span class="prix-actuel1">15,99 €</span>
+                            <span class="ancien-prix1">60 €</span>
                         </div>
                         <h3>Gérer le stress</h3>
                         <p>Lucie Garnier | Formatrice</p>
@@ -77,9 +81,9 @@
                     </div>
                     <div class="card-formation">
                         <img src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="prix">
-                            <span class="prix-actuel">15,99 €</span>
-                            <span class="ancien-prix">60 €</span>
+                        <div class="prix prix1">
+                            <span class="prix-actuel1">15,99 €</span>
+                            <span class="ancien-prix1">60 €</span>
                         </div>
                         <h3>Travailler en équipe</h3>
                         <p>David Moreau | Expert</p>
@@ -94,9 +98,9 @@
                     </div>
                     <div class="card-formation">
                         <img src="maquette/img-course.png" alt="image à couleur unie verte">
-                        <div class="prix">
-                            <span class="prix-actuel">15,99 €</span>
-                            <span class="ancien-prix">60 €</span>
+                        <div class="prix prix1">
+                            <span class="prix-actuel1">15,99 €</span>
+                            <span class="ancien-prix1">60 €</span>
                         </div>
                         <h3>Gérer son temps</h3>
                         <p>Claire Dumas | Coach organisation</p>
@@ -312,7 +316,7 @@
                     <div class="footer-elements" id="container-coordonnées">
                         <h3>Coordonnées</h3>
                         <ul id="liste-coordonnées">
-                            <li>1 place de république, 75003 Paris</li>
+                            <li>1 place de république,<br> 75003 Paris</li>
                             <li>01.02.03.04.05</li>
                             <li>contact@klivio.fr</li>
                         </ul>
