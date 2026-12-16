@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page principale de KLIVIO, formations sur le développement personnel">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +18,7 @@
             <img src="maquette/logo.png" alt="Logo de KLIVIO">
             <p>Les formations</p>
             <input type="search" id="recherche" placeholder="Rechercher">
-            <button class="bouton" id="loupe"><img src="maquette/Icons/loupe.png" alt="icone d'une loupe pour effectuer la rechercher"></button>
+            <button class="bouton" id="loupe">loupe recherche<img src="maquette/Icons/loupe.png" alt="icone d'une loupe pour effectuer la rechercher"></button>
             <div id="boutons1">
                 <button class="bouton-connexion bouton">Connexion</button>
                 <button class="bouton-inscription bouton">Inscription</button>
@@ -28,8 +29,8 @@
     </header>
     <main>
         <section id="hero">
-            <img id="background-hero" src="maquette/bg-header.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
-            <img id="background-hero-mobile" src="maquette/bg-mobile.png" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
+            <img src="maquette/bg-header.png" fetchpriority=high id="background-hero" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
+            <img src="maquette/bg-mobile.png" fetchpriority=high id="background-hero-mobile" alt="Image de fond avec une femme dans une grande pièce assise sur une chaise regardant son ordinateur">
             <div class="inner">
                 <h1>KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
                 <h2>LES MEILLEURS FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</h2>
@@ -193,7 +194,7 @@
                 <h2 class="h2s">AVIS CLIENTS</h2>
                 <article id="container-client">
                     <div class="card-client">
-                        <img src="maquette/juliette.png" alt="Photo de Juliette qui regarde la camera en souriant">
+                        <img src="maquette/juliette.png" class="Photos-id" alt="Photo de Juliette qui regarde la camera en souriant">
                         <h3>Juliette</h3>
                         <div>
                             <img class="stars" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
@@ -207,7 +208,7 @@
                             et la progression est motivante parfait pour se former en autonomie.</p>
                     </div>
                     <div class="card-client">
-                        <img src="maquette/camille.png" alt="Photo de Camille qui regarde le sol, elle est vétue d'un chapeau ">
+                        <img src="maquette/camille.png" class="Photos-id" alt="Photo de Camille qui regarde le sol, elle est vétue d'un chapeau">
                         <h3>Camille</h3>
                         <div>
                             <img class="stars" src="maquette/Icons/star1.png" alt="Une étoile pour la note de la formation">
@@ -236,12 +237,12 @@
                         <li>Espaces d'échanges dédiés pour poser ses questions sur les formations</li>
                     </ul>
                 </div>
-                <img src="maquette/avantages.png" alt="Photo d'une femme souriante assise sur un bureau entrain d'utiliser un ordinateur">
+                <img src="maquette/avantages.png" id="image-avantages" alt="Photo d'une femme souriante assise sur un bureau entrain d'utiliser un ordinateur">
             </div>
         </section>
         <section id="container-créez">
             <div class="inner">
-                <img src="maquette/become-author.png" alt="Photo de vue de dessus d'un bureau où une personne prends des notes dans un cahier en regardant sur son ordinateur une formation vidéos">
+                <img src="maquette/become-author.png" id="image-créez" alt="Photo de vue de dessus d'un bureau où une personne prends des notes dans un cahier en regardant sur son ordinateur une formation vidéos">
                 <div class="card-créez">
                     <h2 class="h2s">CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
                     <ul id="liste-créez">
