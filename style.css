@@ -42,6 +42,7 @@ p {
 header .inner {
     display: grid;
     grid-template-columns: 30% 40% 30%;
+    grid-template-rows: 100%;
     align-items: center;
     height: 100px;
     width: 100%;
@@ -120,33 +121,45 @@ header p {
 
 #hero {
     position: relative;
-    height: 460px;
     width: 100%;
-    overflow: hidden;
+    height: auto;
     display: flex;
     align-items: center;
     justify-content: center;
+    aspect-ratio: 1676 / 450;
+}
 
+#background-hero {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+#background-hero-mobile {
+    display: none;
 }
 
 #hero::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to right, rgb(60, 192, 125, 0.80), rgb(22, 168, 205, 0.80));
+    background: linear-gradient(to right, rgba(60, 192, 125, 0.80), rgba(22, 168, 205, 0.80));
 }
 
-#background-hero {
-    position: absolute;
-    inset: 0;
-    width: 1676px;
-    height: 450px;
-    object-fit: cover;
-    object-position: center;
-}
-
-#background-hero-mobile {
-    display: none;
+#hero .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
 }
 
 #hero .inner {
@@ -288,6 +301,7 @@ header p {
     display: flex;
     flex-direction: column;
     gap: 50px;
+    line-height: 30px;
 }
 
 .card-client {
@@ -453,6 +467,16 @@ header p {
     background-image: url(maquette/Icons/user-profile-square.png);
 }
 
+#titre-desktop {
+    display: flex;
+}
+
+#titre-mobile {
+    display: none;
+    color: #152237;
+    font-size: 50px;
+}
+
 #container-apropos-left {
     background-color: #f5f5f5;
     width: 50%;
@@ -467,8 +491,9 @@ header p {
 
 #container-apropos-left .inner {
     height: auto;
-    
+
 }
+
 #container-apropos-left h2 {
     font-size: 40px;
     font-weight: 900;
@@ -483,7 +508,7 @@ header p {
     aspect-ratio: 1 / 1;
 }
 
-#container-apropos-right img{
+#container-apropos-right img {
     width: 50%;
     max-width: 430px;
     height: auto;
@@ -548,6 +573,7 @@ header p {
 #text-area {
     min-height: 200px;
 }
+
 #bandeau {
     height: 30px;
     width: 100%;
@@ -611,7 +637,7 @@ footer .inner {
 
 #container-coordonnées * {
     margin-top: 0;
-} 
+}
 
 #liste-coordonnées {
     display: flex;
@@ -674,9 +700,13 @@ footer .inner {
     gap: 10px;
 }
 
-@media (max-width: 600px) { 
-    header * > :not(img) {
+@media (max-width: 600px) {
+    header *> :not(img) {
         display: none;
+    }
+
+    header .inner {
+        grid-template-columns: 1fr 1fr;
     }
 
     header img {
@@ -684,9 +714,16 @@ footer .inner {
     }
 
     #toggle {
-        display: flex;
+        display: inline-block;
         background: none;
         border: none;
+        grid-column-start: 2;
+        justify-self: end;
+        grid-row-start: 1;
+    }
+
+    #hero {
+        height: auto;
     }
 
     #background-hero {
@@ -697,9 +734,8 @@ footer .inner {
         display: block;
         position: absolute;
         inset: 0;
-        width: 776px;
-        height: 724px;
-        margin: auto;   
+        width: 100%;
+        height: 100%;
         object-fit: cover;
         object-position: center;
     }
@@ -708,7 +744,7 @@ footer .inner {
         font-size: 32px;
     }
 
-    h2:not(#hero h2){
+    h2:not(#hero h2) {
         font-size: 30px;
         font-weight: 800;
         line-height: 40px;
@@ -727,31 +763,44 @@ footer .inner {
         align-items: center;
     }
 
-    #formations-populaires h2, #formations-récentes h2 {
+    #formations-populaires h2,
+    #formations-récentes h2 {
         text-align: center;
     }
 
-    #container-avantages .inner {
+    #container-avantages .inner,
+    #container-créez .inner {
         flex-direction: column;
         align-items: center;
     }
 
-    #container-avantages img {
+    #container-avantages img,
+    #container-créez img {
         width: 100%;
         height: auto;
     }
 
-    .card-avantages h2 {
+    .card-avantages h2,
+    .card-créez h2 {
         text-align: center;
     }
 
-    .card-avantages {
+    .card-avantages,
+    .card-créez {
         width: 100%;
     }
 
-    #container-créez .inner {
-        flex-direction: column;
-        align-items: center;
+    .card-créez {
+        margin-left: 0;
+    }
+
+    #titre-desktop {
+        display: none;
+    }
+
+    #titre-mobile {
+        display: flex;
+        text-align: center;
     }
 
     #container-apropos {
@@ -762,9 +811,17 @@ footer .inner {
         width: 100%;
     }
 
+    .inner:not(header .inner, footer .inner) {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    #container-apropos-left .inner h2 {
+        text-align: center;
+    }
+
     #container-apropos-right {
         width: 100%;
-        height: 50vh;
     }
 
     #form-contact button {
@@ -775,11 +832,13 @@ footer .inner {
         display: none;
     }
 
-    #ligne { 
-        flex-direction: column; 
+    #ligne {
+        flex-direction: column;
     }
 
-    #footer-bot, #boutons2, #footer-middle{
+    #footer-bot,
+    #boutons2,
+    #footer-middle {
         display: none;
     }
 
@@ -788,9 +847,9 @@ footer .inner {
     }
 
     #footer-top {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
 
     #le-truc-au-milieu {
@@ -801,4 +860,12 @@ footer .inner {
         padding-top: 70px;
     }
 
+    #liste-coordonnées {
+        text-align: start;
+        margin-left: 60px;
+    }
+
+    #liste-coordonnées>li::before {
+        margin-left: -40px;
+    }
 }
